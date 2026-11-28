@@ -1396,3 +1396,73 @@ textarea:focus {
     font-size: 14px;
   }
 }
+
+/* Samlad information på godstransportsidan */
+ul.facts.transport-facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0;
+  margin: 26px 0 0;
+  padding: 0;
+  overflow: hidden;
+  list-style: none;
+  background: #f3f5f3;
+  border: 0;
+  border-radius: 12px;
+  box-shadow: none;
+}
+
+ul.facts.transport-facts > li {
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  min-width: 0;
+  min-height: 76px;
+  margin: 0;
+  padding: 20px 22px;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  color: #202824;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+ul.facts.transport-facts > li:nth-child(even) {
+  border-left: 1px solid #dce1dd;
+}
+
+ul.facts.transport-facts > li:nth-child(n + 3) {
+  border-top: 1px solid #dce1dd;
+}
+
+ul.facts.transport-facts > li::before,
+ul.facts.transport-facts > li::after {
+  content: none;
+}
+
+@media (max-width: 600px) {
+  ul.facts.transport-facts {
+    grid-template-columns: 1fr;
+    margin-top: 22px;
+    padding: 4px 18px;
+  }
+
+  ul.facts.transport-facts > li {
+    min-height: 56px;
+    padding: 16px 4px;
+    border: 0;
+    font-size: 14px;
+  }
+
+  ul.facts.transport-facts > li:nth-child(even) {
+    border-left: 0;
+  }
+
+  ul.facts.transport-facts > li + li {
+    border-top: 1px solid #dce1dd;
+  }
+}
