@@ -1268,3 +1268,131 @@ textarea:focus {
     grid-template-columns: 1fr;
   }
 }
+
+/* Startsidan – ny presentation av Forma Transport */
+
+#om-oss.forma-about-editorial {
+  padding: 32px 0;
+  background: #ffffff;
+  scroll-margin-top: 110px;
+}
+
+#om-oss .forma-about-editorial-grid {
+  display: grid;
+  grid-template-columns: minmax(150px, 0.8fr) minmax(0, 3fr);
+  align-items: start;
+  gap: clamp(28px, 5vw, 72px);
+  padding: 44px 0;
+  border-top: 1px solid #dfe3df;
+  border-bottom: 1px solid #dfe3df;
+}
+
+#om-oss .forma-about-label {
+  margin: 0;
+  color: #202624;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+#om-oss .forma-about-label::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 3px;
+  margin-top: 18px;
+  background: #eb4c16;
+}
+
+#om-oss .forma-about-story {
+  min-width: 0;
+}
+
+#om-oss .forma-about-lead {
+  max-width: 38ch;
+  margin: 0 0 22px;
+  color: #202624;
+  font-size: clamp(25px, 2.6vw, 36px);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.035em;
+}
+
+#om-oss .forma-about-description {
+  max-width: 65ch;
+  margin: 0;
+  color: #58615c;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+#om-oss .forma-about-contact {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  margin-top: 20px;
+  color: #bd390d;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+#om-oss .forma-about-contact span {
+  font-size: 23px;
+}
+
+#om-oss .forma-about-contact:hover {
+  color: #202624;
+}
+
+#om-oss .forma-about-contact:focus-visible {
+  outline: 2px solid #bd390d;
+  outline-offset: 5px;
+}
+
+#om-oss .forma-about-motto {
+  margin: 22px 0 0;
+  color: #202624;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+@media (max-width: 700px) {
+  #om-oss.forma-about-editorial {
+    padding: 16px 0;
+  }
+
+  #om-oss .forma-about-editorial-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 30px 0;
+  }
+
+  #om-oss .forma-about-label {
+    font-size: 12px;
+  }
+
+  #om-oss .forma-about-label::after {
+    margin-top: 12px;
+  }
+
+  #om-oss .forma-about-lead {
+    margin-bottom: 16px;
+    font-size: 25px;
+  }
+
+  #om-oss .forma-about-description {
+    font-size: 15px;
+    line-height: 1.65;
+  }
+
+  #om-oss .forma-about-motto {
+    margin-top: 18px;
+    font-size: 14px;
+  }
+}
