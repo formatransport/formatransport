@@ -1567,3 +1567,17 @@ ul.facts.transport-facts > li::after {
     margin-top: 4px;
   }
 }
+
+/* Mjuk övergång från sidan till lastkajsbilden */
+.forma-footer-photo {
+  position: relative;
+}
+
+.forma-footer-photo::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 40px;
+  background: linear-gradient(to bottom, #fff, transparent);
+  pointer-events: none;
+}
